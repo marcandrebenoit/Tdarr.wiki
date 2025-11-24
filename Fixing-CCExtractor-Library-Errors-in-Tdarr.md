@@ -47,7 +47,7 @@ error while loading shared libraries: liblept.so.5
    cd /path/to/Tdarr/Tdarr_Server
    ```
 
-2. **Backup the original bundled CCExtractor** (optional):
+2. **Backup the original bundled CCExtractor**:
    ```bash
    mv assets/app/ccextractor/linux_x64/ccextractor assets/app/ccextractor/linux_x64/ccextractor.backup
    ```
