@@ -205,12 +205,14 @@ If you edit the service file, reload and restart:
 
 ```bash
 # Edit service file
+sudo nano /etc/systemd/system/tdarr-server.service
 sudo nano /etc/systemd/system/tdarr-node.service
 
 # Reload systemd
 sudo systemctl daemon-reload
 
 # Restart service
+sudo systemctl restart tdarr-server
 sudo systemctl restart tdarr-node
 ```
 
