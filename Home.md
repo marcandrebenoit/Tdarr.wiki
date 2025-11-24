@@ -1,6 +1,6 @@
 Here are some documentation additions for Linux users (tested on Ubuntu 24.04) 
 
-* Fix the ccextractor error message.
+* [Fix the ccextractor error message.](https://github.com/marcandrebenoit/Tdarr/wiki/Linux-Systemd-Install)
 
-* Setup headless node and server systemd services.
+* [Setup headless node and server systemd services.](https://github.com/marcandrebenoit/Tdarr/wiki/Linux-Systemd-Install)
 
